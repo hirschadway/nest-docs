@@ -22,6 +22,12 @@ export default defineConfig({
         ]
       },
       {
+        text: 'اجزای اصلی NestJS',
+        items: [
+          { text: 'کنترلرها (Controllers)', link: '/fundamentals/controllers' }
+        ]
+      },
+      {
         text: 'مفاهیم مهم',
         items: [
           { text: 'وابستگی کم (Loosely Coupled)', link: '/concepts/loosely-coupled' }
