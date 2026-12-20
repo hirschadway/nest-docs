@@ -2,6 +2,8 @@ import { defineConfig } from 'vitepress'
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
+  lang: 'fa-IR',
+  dir: 'rtl',
   title: "NestJs Docs",
   description: "My NestJs Docs",
   themeConfig: {
