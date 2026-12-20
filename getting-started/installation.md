@@ -4,7 +4,7 @@ outline: false
 
 # راه‌اندازی پروژه
 
-<DocTabs :tabs="[{ id: 'install', label: 'نصب و ایجاد پروژه' }]">
+<DocTabs :tabs="[{ id: 'install', label: 'نصب و ایجاد پروژه' }, { id: 'observe', label: 'NestJS Observe' }, { id: 'agents', label: 'Coding Agents' }, { id: 'structure', label: 'ساختار اولیه پروژه' }, { id: 'errors', label: 'خطاهای راه‌اندازی' }]">
 
 <template #install>
 
@@ -40,6 +40,127 @@ nest new project-name
 ```
 
 [مستندات رسمی NestJS](https://docs.nestjs.com/first-steps)
+
+</template>
+
+<template #observe>
+
+## نظارت بر برنامه (NestJS Observe)
+
+سرویس رسمی NestJS برای مشاهده درخواست‌ها، خطاها، Background Jobs و Distributed Tracing است.
+
+هنگام ایجاد پروژه، CLI امکان نصب SDK را فراهم می‌کند. در حالت پیش‌فرض فعال است، اما تا اتصال پروژه به سرویس، داده‌ای ارسال نمی‌کند.
+
+```bash
+nest new project-name --observe
+nest new project-name --no-observe
+```
+
+برای اتصال پروژه در آینده:
+
+```bash
+npx @nestjs/observe link
+```
+
+پس از تأیید اتصال در مرورگر، اطلاعات اتصال در فایل `.env` ذخیره می‌شوند. این فایل نباید در Git ثبت شود.
+
+[مستندات رسمی Observe](https://docs.nestjs.com/first-steps#setup)
+
+</template>
+
+<template #agents>
+
+## دستیارهای برنامه‌نویسی (Coding Agents)
+
+Nest CLI دستورالعمل‌های `AGENTS.md` و مهارت‌های رسمی NestJS را برای Codex، Cursor و Claude Code فراهم می‌کند تا دستیارها از الگوهای مناسب فریم‌ورک استفاده کنند.
+
+برای ایجاد پروژه بدون مهارت‌ها:
+
+```bash
+nest new project-name --skip-skills
+```
+
+برای افزودن یا به‌روزرسانی مهارت‌ها در پروژه موجود:
+
+```bash
+npx @nestjs/skills@latest add
+```
+
+[مستندات رسمی Coding Agents](https://docs.nestjs.com/first-steps#coding-agents)
+
+</template>
+
+<template #structure>
+
+## ساختار اولیه پروژه
+
+```text
+src/
+├── app.controller.spec.ts
+├── app.controller.ts
+├── app.module.ts
+├── app.service.ts
+└── main.ts
+```
+
+| فایل | وظیفه |
+| --- | --- |
+| `app.controller.ts` | دریافت درخواست‌ها |
+| `app.controller.spec.ts` | تست واحد Controller |
+| `app.module.ts` | ماژول ریشه |
+| `app.service.ts` | منطق سرویس |
+| `main.ts` | نقطه ورود برنامه |
+
+## نقطه ورود برنامه
+
+```typescript
+import { NestFactory } from '@nestjs/core';
+import { AppModule } from './app.module.js';
+
+async function bootstrap() {
+  const app = await NestFactory.create(AppModule);
+  await app.listen(process.env.PORT ?? 3000);
+}
+
+await bootstrap();
+```
+
+این مثال برای ESM است. متد `create()` نمونه برنامه را ایجاد می‌کند و `listen()` سرور HTTP را راه‌اندازی می‌کند.
+
+[منبع رسمی](https://docs.nestjs.com/first-steps#setup)
+
+</template>
+
+<template #errors>
+
+## مدیریت خطای راه‌اندازی
+
+اگر ایجاد برنامه ناموفق باشد، NestJS به‌صورت پیش‌فرض پردازش را با کد خروج ۱ خاتمه می‌دهد.
+
+با تنظیم `abortOnError: false` می‌توان خطا را دریافت و مدیریت کرد:
+
+```typescript
+import { NestFactory } from '@nestjs/core';
+import { AppModule } from './app.module.js';
+
+async function bootstrap() {
+  try {
+    const app = await NestFactory.create(AppModule, {
+      abortOnError: false,
+    });
+    await app.listen(process.env.PORT ?? 3000);
+  } catch (error) {
+    console.error('Application startup failed:', error);
+    process.exitCode = 1;
+  }
+}
+
+await bootstrap();
+```
+
+این تنظیم برای مدیریت خطای ایجاد برنامه است و جایگزین Exception Filters برای خطاهای درخواست‌های HTTP نیست.
+
+[منبع رسمی](https://docs.nestjs.com/first-steps#setup)
 
 </template>
 
