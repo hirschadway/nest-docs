@@ -12,7 +12,7 @@ NestJS یک فریم‌ورک برای ساخت برنامه‌های سمت س�
 
 ## فلسفه
 
-هدف NestJS ارائه معماری مشخص برای ساخت برنامه‌هایی است که قابل تست (Testable)، مقیاس‌پذیر (Scalable)، دارای وابستگی کم (Loosely Coupled) و قابل نگهداری (Maintainable) باشند.
+هدف NestJS ارائه معماری مشخص برای ساخت برنامه‌هایی است که قابل تست (Testable)، مقیاس‌پذیر (Scalable)، دارای [وابستگی کم (Loosely Coupled)](/concepts/loosely-coupled) و قابل نگهداری (Maintainable) باشند.
 
 معماری آن تا حد زیادی از Angular الهام گرفته شده است.
 
