@@ -8,3 +8,13 @@
 - Make only changes explicitly requested by the owner. Do not modify unrelated files.
 - Check affected links and navigation, and run the configured build when possible. Report unverified checks and blockers.
 - Keep conversational replies short and direct.
+
+## Documentation language and style
+
+- Write explanations in clear, concise Persian.
+- Keep headings in English, aligned with the official NestJS documentation.
+- Preserve technical terms in English.
+- Write code and code comments in English.
+- Use English file and directory names.
+- Render Persian prose right-to-left (RTL) and code left-to-right (LTR).
+- Include direct links to the relevant official NestJS documentation pages.
