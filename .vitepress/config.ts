@@ -19,6 +19,12 @@ export default defineConfig({
         items: [
           { text: 'معرفی', link: '/overview/introduction' }
         ]
+      },
+      {
+        text: 'مفاهیم مهم',
+        items: [
+          { text: 'وابستگی کم (Loosely Coupled)', link: '/concepts/loosely-coupled' }
+        ]
       }
     ],
 
