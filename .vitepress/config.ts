@@ -10,14 +10,20 @@ export default defineConfig({
     // https://vitepress.dev/reference/default-theme-config
     nav: [
       { text: 'خانه', link: '/' },
-      { text: 'نمای کلی', link: '/overview/introduction' }
+      { text: 'آشنایی با NestJS', link: '/overview/introduction' }
     ],
 
     sidebar: [
       {
-        text: 'نمای کلی',
+        text: 'آشنایی با NestJS',
         items: [
-          { text: 'معرفی', link: '/overview/introduction' }
+          { text: 'معرفی و قابلیت‌ها', link: '/overview/introduction' }
+        ]
+      },
+      {
+        text: 'راه‌اندازی پروژه',
+        items: [
+          { text: 'نصب و ایجاد پروژه', link: '/getting-started/installation' }
         ]
       },
       {
