@@ -10,10 +10,17 @@ export default defineConfig({
     // https://vitepress.dev/reference/default-theme-config
     nav: [
       { text: 'Home', link: '/' },
+      { text: 'Overview', link: '/overview/introduction' },
       { text: 'Examples', link: '/markdown-examples' }
     ],
 
     sidebar: [
+      {
+        text: 'Overview',
+        items: [
+          { text: 'Introduction', link: '/overview/introduction' }
+        ]
+      },
       {
         text: 'Examples',
         items: [
