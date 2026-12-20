@@ -12,9 +12,9 @@
 ## Documentation language and style
 
 - Write explanations in clear, concise Persian.
-- Keep headings in English, aligned with the official NestJS documentation.
+- Write headings, navigation labels, sidebar labels, and user-facing interface text in Persian, aligned with the official NestJS documentation. Preserve English technical terms where useful.
 - Preserve technical terms in English.
 - Write code and code comments in English.
 - Use English file and directory names.
-- Render Persian prose right-to-left (RTL) and code left-to-right (LTR).
+- Render Persian prose and headings right-to-left (RTL) and code left-to-right (LTR).
 - Include direct links to the relevant official NestJS documentation pages.
