@@ -4,7 +4,7 @@ outline: false
 
 # معرفی و قابلیت‌ها
 
-<DocTabs :tabs="[{ id: 'intro', label: 'معرفی' }, { id: 'features', label: 'قابلیت‌ها' }, { id: 'comparison', label: 'مقایسه با Laravel' }]">
+<DocTabs :tabs="[{ id: 'intro', label: 'معرفی' }, { id: 'features', label: 'قابلیت‌ها' }, { id: 'language', label: 'زبان برنامه‌نویسی' }, { id: 'comparison', label: 'مقایسه با Laravel' }]">
 
 <template #intro>
 
@@ -25,6 +25,18 @@ NestJS یک فریم‌ورک سمت سرور مبتنی بر Node.js است ک�
 - استفاده پیش‌فرض از Express و امکان استفاده از Fastify
 
 برخلاف Laravel، بسیاری از امکانات زیرساختی با انتخاب و نصب ماژول‌های مناسب به پروژه اضافه می‌شوند.
+
+</template>
+
+<template #language>
+
+NestJS با [TypeScript](https://www.typescriptlang.org/) نوشته شده و روی [Node.js](https://nodejs.org/en/) اجرا می‌شود. از هر دو زبان TypeScript و JavaScript پشتیبانی می‌کند.
+
+طبق مستندات رسمی، برای استفاده از JavaScript ساده به دلیل استفاده NestJS از قابلیت‌های جدید زبان، به [Babel](https://babeljs.io/) نیاز است.
+
+بیشتر مثال‌های مستندات رسمی با TypeScript نوشته شده‌اند و با گزینه تغییر زبان در بالای قطعه‌کدهای دارای این قابلیت، می‌توان نسخه JavaScript را مشاهده کرد.
+
+در این مستندات شخصی، TypeScript زبان اصلی مثال‌ها است.
 
 </template>
 
