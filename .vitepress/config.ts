@@ -4,34 +4,30 @@ import { defineConfig } from 'vitepress'
 export default defineConfig({
   lang: 'fa-IR',
   dir: 'rtl',
-  title: "NestJs Docs",
-  description: "My NestJs Docs",
+  title: "مستندات NestJS",
+  description: "مستندات شخصی NestJS",
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     nav: [
-      { text: 'Home', link: '/' },
-      { text: 'Overview', link: '/overview/introduction' },
-      { text: 'Examples', link: '/markdown-examples' }
+      { text: 'خانه', link: '/' },
+      { text: 'نمای کلی', link: '/overview/introduction' }
     ],
 
     sidebar: [
       {
-        text: 'Overview',
+        text: 'نمای کلی',
         items: [
-          { text: 'Introduction', link: '/overview/introduction' }
-        ]
-      },
-      {
-        text: 'Examples',
-        items: [
-          { text: 'Markdown Examples', link: '/markdown-examples' },
-          { text: 'Runtime API Examples', link: '/api-examples' }
+          { text: 'معرفی', link: '/overview/introduction' }
         ]
       }
     ],
 
+    outline: { label: 'در این صفحه' },
+    docFooter: { prev: 'صفحه قبل', next: 'صفحه بعد' },
+    sidebarMenuLabel: 'فهرست مطالب',
+    returnToTopLabel: 'بازگشت به بالا',
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/vuejs/vitepress' }
+      { icon: 'github', link: 'https://github.com/hirschadway/nest-docs' }
     ]
   }
 })
