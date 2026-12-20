@@ -18,3 +18,9 @@
 - Use English file and directory names.
 - Render Persian prose and headings right-to-left (RTL) and code left-to-right (LTR).
 - Include direct links to the relevant official NestJS documentation pages.
+
+## Content organization
+
+- Group closely related topics within a single page using the reusable `DocTabs` component instead of adding unnecessary sidebar entries.
+- Keep independent topics on separate pages when appropriate.
+- Disable the page outline when tab-specific headings would otherwise appear together in the outline.
