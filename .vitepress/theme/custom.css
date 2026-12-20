@@ -1,0 +1,19 @@
+/* Persian prose follows the document direction; technical content stays LTR. */
+.vp-doc pre,
+.vp-doc pre code,
+.vp-doc div[class*='language-'],
+.vp-doc .vp-code-group {
+  direction: ltr;
+  text-align: left;
+}
+
+.vp-doc :not(pre) > code {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+/* Documentation headings are written in English. */
+.vp-doc :is(h1, h2, h3, h4, h5, h6) {
+  direction: ltr;
+  text-align: left;
+}
