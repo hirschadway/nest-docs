@@ -22,7 +22,7 @@ NestJS یک فریم‌ورک سمت سرور مبتنی بر Node.js است ک�
 - پشتیبانی از WebSocket و Microservices
 - اعتبارسنجی، Guards، Interceptors و Exception Filters
 - یکپارچه‌سازی با ORMها، صف‌ها و سیستم‌های Cache
-- استفاده پیش‌فرض از Express و امکان استفاده از Fastify
+- پشتیبانی از Express و Fastify؛ در پروژه‌های ما فقط از Fastify استفاده می‌شود.
 
 برخلاف Laravel، بسیاری از امکانات زیرساختی با انتخاب و نصب ماژول‌های مناسب به پروژه اضافه می‌شوند.
 
