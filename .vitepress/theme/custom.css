@@ -12,8 +12,8 @@
   unicode-bidi: isolate;
 }
 
-/* Documentation headings are written in English. */
+/* Persian documentation headings follow RTL. */
 .vp-doc :is(h1, h2, h3, h4, h5, h6) {
-  direction: ltr;
-  text-align: left;
+  direction: rtl;
+  text-align: right;
 }
