@@ -17,13 +17,8 @@ export default defineConfig({
       {
         text: 'آشنایی با NestJS',
         items: [
-          { text: 'معرفی و قابلیت‌ها', link: '/overview/introduction' }
-        ]
-      },
-      {
-        text: 'راه‌اندازی پروژه',
-        items: [
-          { text: 'نصب و ایجاد پروژه', link: '/getting-started/installation' }
+          { text: 'معرفی و قابلیت‌ها', link: '/overview/introduction' },
+          { text: 'راه‌اندازی پروژه', link: '/getting-started/installation' }
         ]
       },
       {
