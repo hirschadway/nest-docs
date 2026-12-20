@@ -1,4 +1,12 @@
-# نصب و ایجاد پروژه
+---
+outline: false
+---
+
+# راه‌اندازی پروژه
+
+<DocTabs :tabs="[{ id: 'install', label: 'نصب و ایجاد پروژه' }]">
+
+<template #install>
 
 ابتدا Nest CLI را نصب کنید:
 
@@ -13,3 +21,7 @@ nest new project-name
 ```
 
 [مستندات رسمی NestJS](https://docs.nestjs.com/first-steps)
+
+</template>
+
+</DocTabs>
