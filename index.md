@@ -1,25 +1,23 @@
 ---
-# https://vitepress.dev/reference/default-theme-home-page
 layout: home
 
 hero:
-  name: "NestJs Docs"
-  text: "My NestJs Docs"
-  tagline: My great project tagline
+  name: "NestJS Docs"
+  text: "مستندات شخصی NestJS"
+  tagline: "یادگیری ساده و کاربردی NestJS بر اساس مستندات رسمی"
   actions:
     - theme: brand
-      text: Markdown Examples
-      link: /markdown-examples
+      text: Official Documentation
+      link: https://docs.nestjs.com/
     - theme: alt
-      text: API Examples
-      link: /api-examples
+      text: GitHub
+      link: https://github.com/hirschadway/nest-docs
 
 features:
-  - title: Feature A
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - title: Feature B
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - title: Feature C
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
+  - title: Official Sources
+    details: مطالب بر اساس مستندات رسمی NestJS تهیه و بازنویسی می‌شوند.
+  - title: Simple Explanations
+    details: مفاهیم به زبان فارسی، مختصر و همراه با اصطلاحات تخصصی انگلیسی توضیح داده می‌شوند.
+  - title: Practical Examples
+    details: مثال‌های کاربردی TypeScript برای درک بهتر مفاهیم و استفاده در پروژه‌های واقعی.
 ---
-
