@@ -39,6 +39,22 @@ npm install -g @nestjs/cli
 nest new project-name --type esm
 ```
 
+## انتخاب Fastify
+
+در این مستندات از Fastify به‌جای Express استفاده می‌کنیم. پس از ایجاد پروژه، Adapter را نصب کنید:
+
+```bash
+npm install @nestjs/platform-fastify
+```
+
+فایل `main.ts` را مطابق تب ساختار اولیه پروژه تنظیم کنید. پس از جایگزینی Adapter می‌توانید وابستگی Express را حذف کنید:
+
+```bash
+npm uninstall @nestjs/platform-express
+```
+
+[مستندات رسمی Fastify](https://docs.nestjs.com/techniques/performance)
+
 [مستندات رسمی NestJS](https://docs.nestjs.com/first-steps)
 
 </template>
@@ -115,10 +131,11 @@ src/
 
 ```typescript
 import { NestFactory } from '@nestjs/core';
+import { FastifyAdapter, type NestFastifyApplication } from '@nestjs/platform-fastify';
 import { AppModule } from './app.module.js';
 
 async function bootstrap() {
-  const app = await NestFactory.create(AppModule);
+  const app = await NestFactory.create<NestFastifyApplication>(AppModule, new FastifyAdapter());
   await app.listen(process.env.PORT ?? 3000);
 }
 
@@ -141,11 +158,12 @@ await bootstrap();
 
 ```typescript
 import { NestFactory } from '@nestjs/core';
+import { FastifyAdapter, type NestFastifyApplication } from '@nestjs/platform-fastify';
 import { AppModule } from './app.module.js';
 
 async function bootstrap() {
   try {
-    const app = await NestFactory.create(AppModule, {
+    const app = await NestFactory.create<NestFastifyApplication>(AppModule, new FastifyAdapter(), {
       abortOnError: false,
     });
     await app.listen(process.env.PORT ?? 3000);
