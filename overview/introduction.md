@@ -1,8 +1,8 @@
-# Introduction
+# معرفی
 
 NestJS یک فریم‌ورک برای ساخت برنامه‌های سمت سرور با Node.js است که به ساختار منظم، توسعه‌پذیری و نگهداری آسان پروژه کمک می‌کند.
 
-## Key Features
+## ویژگی‌های اصلی
 
 - پشتیبانی از TypeScript و JavaScript
 - معماری ماژولار (Modular Architecture)
@@ -10,13 +10,13 @@ NestJS یک فریم‌ورک برای ساخت برنامه‌های سمت س�
 - استفاده از Express به‌صورت پیش‌فرض و پشتیبانی از Fastify
 - ترکیب مفاهیم OOP، Functional Programming و Functional Reactive Programming
 
-## Philosophy
+## فلسفه
 
 هدف NestJS ارائه معماری مشخص برای ساخت برنامه‌هایی است که قابل تست (Testable)، مقیاس‌پذیر (Scalable)، دارای وابستگی کم (Loosely Coupled) و قابل نگهداری (Maintainable) باشند.
 
 معماری آن تا حد زیادی از Angular الهام گرفته شده است.
 
-## Installation
+## نصب
 
 ابتدا Nest CLI را نصب کنید:
 
@@ -30,6 +30,6 @@ npm install -g @nestjs/cli
 nest new project-name
 ```
 
-## Source
+## منبع
 
-[Official NestJS Documentation](https://docs.nestjs.com/)
+[مستندات رسمی NestJS](https://docs.nestjs.com/)
