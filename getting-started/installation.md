@@ -33,10 +33,10 @@ npm -v
 npm install -g @nestjs/cli
 ```
 
-سپس پروژه جدید بسازید:
+در این مستندات و پروژه‌ها از **ESM (ECMAScript Modules)** به‌عنوان سیستم ماژول استفاده می‌کنیم، نه CommonJS. برای ایجاد پروژه با ESM:
 
 ```bash
-nest new project-name
+nest new project-name --type esm
 ```
 
 [مستندات رسمی NestJS](https://docs.nestjs.com/first-steps)
@@ -52,8 +52,8 @@ nest new project-name
 هنگام ایجاد پروژه، CLI امکان نصب SDK را فراهم می‌کند. در حالت پیش‌فرض فعال است، اما تا اتصال پروژه به سرویس، داده‌ای ارسال نمی‌کند.
 
 ```bash
-nest new project-name --observe
-nest new project-name --no-observe
+nest new project-name --type esm --observe
+nest new project-name --type esm --no-observe
 ```
 
 برای اتصال پروژه در آینده:
@@ -77,7 +77,7 @@ Nest CLI دستورالعمل‌های `AGENTS.md` و مهارت‌های رسم
 برای ایجاد پروژه بدون مهارت‌ها:
 
 ```bash
-nest new project-name --skip-skills
+nest new project-name --type esm --skip-skills
 ```
 
 برای افزودن یا به‌روزرسانی مهارت‌ها در پروژه موجود:
@@ -125,7 +125,7 @@ async function bootstrap() {
 await bootstrap();
 ```
 
-این مثال برای ESM است. متد `create()` نمونه برنامه را ایجاد می‌کند و `listen()` سرور HTTP را راه‌اندازی می‌کند.
+در ESM از import/export استفاده می‌کنیم و در importهای نسبی این مثال، پسوند فایل خروجی `.js` را می‌نویسیم، حتی اگر فایل منبع TypeScript باشد. متد `create()` نمونه برنامه را ایجاد می‌کند و `listen()` سرور HTTP را راه‌اندازی می‌کند.
 
 [منبع رسمی](https://docs.nestjs.com/first-steps#setup)
 
