@@ -7,6 +7,9 @@ hero:
   tagline: "یادگیری ساده و کاربردی NestJS بر اساس مستندات رسمی"
   actions:
     - theme: brand
+      text: Get Started
+      link: /overview/introduction
+    - theme: alt
       text: Official Documentation
       link: https://docs.nestjs.com/
     - theme: alt
