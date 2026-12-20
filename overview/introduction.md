@@ -2,48 +2,57 @@
 outline: false
 ---
 
-# معرفی
+# معرفی و قابلیت‌ها
 
-<DocTabs :tabs="[{ id: 'intro', label: 'معرفی' }, { id: 'install', label: 'نصب' }]">
+<DocTabs :tabs="[{ id: 'intro', label: 'معرفی' }, { id: 'features', label: 'قابلیت‌ها' }, { id: 'comparison', label: 'مقایسه با Laravel' }]">
 
 <template #intro>
 
-NestJS یک فریم‌ورک برای ساخت برنامه‌های سمت سرور با Node.js است که به ساختار منظم، توسعه‌پذیری و نگهداری آسان پروژه کمک می‌کند.
+NestJS یک فریم‌ورک سمت سرور مبتنی بر Node.js است که با معماری ماژولار و Dependency Injection، ساخت برنامه‌های قابل توسعه و نگهداری را ساده‌تر می‌کند.
 
-## ویژگی‌های اصلی
-
-- پشتیبانی از TypeScript و JavaScript
-- معماری ماژولار (Modular Architecture)
-- تزریق وابستگی (Dependency Injection)
-- استفاده از Express به‌صورت پیش‌فرض و پشتیبانی از Fastify
-- ترکیب مفاهیم OOP، Functional Programming و Functional Reactive Programming
-
-## فلسفه
-
-هدف NestJS ارائه معماری مشخص برای ساخت برنامه‌هایی است که قابل تست (Testable)، مقیاس‌پذیر (Scalable)، دارای [وابستگی کم (Loosely Coupled)](/concepts/loosely-coupled) و قابل نگهداری (Maintainable) باشند.
-
-معماری آن تا حد زیادی از Angular الهام گرفته شده است.
+هدف آن ساخت برنامه‌های قابل تست، مقیاس‌پذیر و دارای [وابستگی کم (Loosely Coupled)](/concepts/loosely-coupled) است. معماری آن از Angular الهام گرفته شده است.
 
 </template>
 
-<template #install>
+<template #features>
 
-ابتدا Nest CLI را نصب کنید:
+- معماری ماژولار و Dependency Injection
+- پشتیبانی از TypeScript و JavaScript
+- ساخت REST API و GraphQL
+- پشتیبانی از WebSocket و Microservices
+- اعتبارسنجی، Guards، Interceptors و Exception Filters
+- یکپارچه‌سازی با ORMها، صف‌ها و سیستم‌های Cache
+- استفاده پیش‌فرض از Express و امکان استفاده از Fastify
 
-```bash
-npm install -g @nestjs/cli
-```
+برخلاف Laravel، بسیاری از امکانات زیرساختی با انتخاب و نصب ماژول‌های مناسب به پروژه اضافه می‌شوند.
 
-سپس پروژه جدید بسازید:
+</template>
 
-```bash
-nest new project-name
-```
+<template #comparison>
+
+| موضوع | Laravel | NestJS |
+| --- | --- | --- |
+| زبان | PHP | TypeScript / JavaScript |
+| ساختار | MVC و Service Providers | Modules، Controllers و Providers |
+| تزریق وابستگی | Service Container | DI Container |
+| مسیرها | فایل‌های Route و Controller | Decorators روی Controller |
+| دیتابیس | Eloquent ORM | انتخاب ORM مانند TypeORM یا Prisma |
+| اعتبارسنجی | Form Request و Validator | DTO و ValidationPipe |
+| کنترل دسترسی | Middleware، Gates و Policies | Guards و Middleware |
+| رویدادها و صف‌ها | امکانات یکپارچه فریم‌ورک | ماژول‌ها و کتابخانه‌های قابل انتخاب |
+| محیط اجرا | معمولاً PHP-FPM یا Octane | پردازش ماندگار Node.js |
+
+## تفاوت معماری
+
+در Laravel امکانات متداول از پیش یکپارچه شده‌اند؛ در NestJS ساختار ماژولار و قراردادهای معماری مشخص هستند، اما انتخاب بسیاری از ابزارهای زیرساختی به توسعه‌دهنده واگذار می‌شود.
+
+برای مهاجرت از Laravel، شناخت Modules، Providers، Dependency Injection و چرخه درخواست اهمیت بیشتری از یادگیری مجدد مفاهیم عمومی وب دارد.
 
 </template>
 
 </DocTabs>
 
-## منبع
+## منابع
 
-[مستندات رسمی NestJS](https://docs.nestjs.com/)
+- [مستندات رسمی NestJS](https://docs.nestjs.com/)
+- [مستندات رسمی Laravel](https://laravel.com/docs)
