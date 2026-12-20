@@ -1,4 +1,12 @@
+---
+outline: false
+---
+
 # معرفی
+
+<DocTabs :tabs="[{ id: 'intro', label: 'معرفی' }, { id: 'install', label: 'نصب' }]">
+
+<template #intro>
 
 NestJS یک فریم‌ورک برای ساخت برنامه‌های سمت سرور با Node.js است که به ساختار منظم، توسعه‌پذیری و نگهداری آسان پروژه کمک می‌کند.
 
@@ -16,7 +24,9 @@ NestJS یک فریم‌ورک برای ساخت برنامه‌های سمت س�
 
 معماری آن تا حد زیادی از Angular الهام گرفته شده است.
 
-## نصب
+</template>
+
+<template #install>
 
 ابتدا Nest CLI را نصب کنید:
 
@@ -29,6 +39,10 @@ npm install -g @nestjs/cli
 ```bash
 nest new project-name
 ```
+
+</template>
+
+</DocTabs>
 
 ## منبع
 
