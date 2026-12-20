@@ -15,6 +15,7 @@
 - Write headings, navigation labels, sidebar labels, and user-facing interface text in Persian, aligned with the official NestJS documentation. Preserve English technical terms where useful.
 - Preserve technical terms in English.
 - Write all programming examples exclusively in TypeScript using ESM (ECMAScript Modules), not CommonJS. Use ESM-compatible project setup and imports. Write code and code comments in English.
+- Use Fastify as the HTTP adapter in all project setup and platform-specific examples. Do not use Express in examples.
 - Use English file and directory names.
 - Render Persian prose and headings right-to-left (RTL) and code left-to-right (LTR).
 - Include direct links to the relevant official NestJS documentation pages.
