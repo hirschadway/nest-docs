@@ -2,6 +2,9 @@ import { defineConfig } from 'vitepress'
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
+  base: '/nest-docs/',
+  // Repository guidance is not part of the published documentation.
+  srcExclude: ['README.md', 'AGENTS.md', '.ai/**'],
   lang: 'fa-IR',
   dir: 'rtl',
   title: "مستندات NestJS",
